@@ -28,10 +28,8 @@ pip install websocket-client
 
 ### 3. Install this skill in Claude Code
 
-Download `ide-adapter-skill.skill` from [Releases](https://github.com/godstale/IDE-Adapter-Skill/releases), then:
-
-```
-/skills install ide-adapter-skill.skill
+```bash
+npx skills add github:godstale/IDE-Adapter-Skill
 ```
 
 ### 4. Verify
@@ -83,12 +81,11 @@ Once installed, Claude can use these VS Code features directly from the CLI:
 ## Installation
 
 1. Install [IDE Adapter](https://github.com/godstale/IDE-Adapter) in VS Code
-2. Download `ide-adapter-skill.skill` from [Releases](https://github.com/godstale/IDE-Adapter-Skill/releases)
-3. Install in Claude Code:
+2. Install this skill in Claude Code:
+   ```bash
+   npx skills add github:godstale/IDE-Adapter-Skill
    ```
-   /skills install ide-adapter-skill.skill
-   ```
-4. Install the Python dependency:
+3. Install the Python dependency:
    ```bash
    pip install websocket-client
    ```
